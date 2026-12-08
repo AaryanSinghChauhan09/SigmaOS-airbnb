@@ -1,3 +1,4 @@
+#![forbid(unsafe_code)]
 //! SigmaOS-airbnb — CLI over the persistent airbnb-item store.
 //!
 //! Commands:
