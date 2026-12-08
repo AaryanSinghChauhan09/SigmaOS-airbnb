@@ -8,3 +8,7 @@ description = "SigmaOS airbnb component"
 [lib]
 name = "airbnb"
 path = "src/lib.rs"
+
+[[bin]]
+name = "SigmaOS-airbnb"
+path = "src/main.rs"
