@@ -30,9 +30,9 @@ pub fn unfold(text: &str) -> Vec<String> {
     let mut out: Vec<String> = Vec::new();
     for raw in text.lines() {
         if (raw.starts_with(' ') || raw.starts_with('\t')) && !out.is_empty() {
-            out.last_mut().unwrap().push_str(raw[1..].trim_end());
+            out.last_mut().unwrap().push_str(&raw[1..]);
         } else {
-            out.push(raw.trim_end().to_string());
+            out.push(raw.to_string());
         }
     }
     out
