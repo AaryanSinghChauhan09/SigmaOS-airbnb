@@ -1,6 +1,6 @@
 ---
 name: sigmaos-airbnb-maintenance
-description: Maintain SigmaOS-airbnb (system): Airbnb component for SigmaOS
+description: "Maintain SigmaOS-airbnb (system): Airbnb component for SigmaOS"
 ---
 
 # SigmaOS-airbnb Maintenance & Parity Skill
