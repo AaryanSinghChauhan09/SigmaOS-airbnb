@@ -7,7 +7,7 @@ description = "iCalendar (RFC 5545) parser for booking/lodging"
 upstream = []
 
 [contract]
-provides = ["component"]
+provides = ["SigmaOS-airbnb", "sigmaos-airbnb"]
 depends_on = ["SigmaOS-system"]
 
 [maturity]
