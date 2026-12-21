@@ -3,7 +3,7 @@ name = "SigmaOS-airbnb"
 tier = 2
 stability = "beta"
 language = "rust"
-description = "Airbnb component for SigmaOS"
+description = "iCalendar (RFC 5545) parser for booking/lodging"
 upstream = []
 
 [contract]
