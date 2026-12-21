@@ -1,6 +1,6 @@
 # SigmaOS-airbnb Component Wiki
 
-Airbnb component for SigmaOS
+iCalendar (RFC 5545) parser for booking/lodging
 
 ## Overview
 
