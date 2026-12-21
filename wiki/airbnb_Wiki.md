@@ -6,7 +6,7 @@ iCalendar (RFC 5545) parser for booking/lodging
 
 SigmaOS-airbnb is a SigmaOS component. **Language:** rust · **Tier:** 2 · **Stability:** beta
 
-**Provides:** `component`
+**Provides:** `SigmaOS-airbnb`, `sigmaos-airbnb`
 
 **Depends on:** `SigmaOS-system`
 
