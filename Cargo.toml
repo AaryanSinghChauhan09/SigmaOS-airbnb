@@ -3,7 +3,7 @@ name = "SigmaOS-airbnb"
 version = "0.1.0"
 edition = "2021"
 license = "GPL-3.0-or-later"
-description = "SigmaOS airbnb component"
+description = "iCalendar (RFC 5545) parser for booking/lodging"
 
 [lib]
 name = "airbnb"
