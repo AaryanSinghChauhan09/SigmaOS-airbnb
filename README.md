@@ -1,6 +1,6 @@
 # SigmaOS-airbnb
 
-- **Description:** Airbnb component for SigmaOS
+- **Description:** iCalendar (RFC 5545) parser for booking/lodging
 - **Language:** rust · **Maturity:** Implemented
 - **Implementation:** Rust crate — 2 source file(s), ~213 non-empty LOC
 - **Tests:** `tests/` present

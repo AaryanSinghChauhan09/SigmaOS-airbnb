@@ -4,7 +4,7 @@
 
 ## 1. Current Working Status
 
-- **Description:** Airbnb component for SigmaOS
+- **Description:** iCalendar (RFC 5545) parser for booking/lodging
 - **Working State:** **Implemented & Tested**
 - **Component Metadata:** Name `SigmaOS-airbnb` · Version `0.1.0` · Kind `common_lib` · Category `Developer Tools`
 - **Declared Maturity:** `Implemented` | **Active Registry (`COMPONENTS-ACTIVE.toml`):** No
